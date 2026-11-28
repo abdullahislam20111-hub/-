@@ -1,0 +1,62 @@
+
+
+
+h1{
+    text-align: center;
+    font-family: Amiri, Cochin, Georgia, Times, 'Times New Roman', serif;
+    color: #ffffff;
+}
+h1:hover{
+    color: red;
+}
+p{
+    text-align: center;
+    color: #ffffff;
+}
+p:hover{
+    color: red;
+}
+.ww{
+    text-align: center;
+    color: #ffffff;
+}
+.ww:hover{
+    color: red;
+}
+.classA{
+    text-align: center;
+    color: #ffffff;
+}
+.classA:hover{
+    color: red;
+}
+.myvideo_{
+    position: fixed;
+    min-width: 100%;
+    min-height: 100%;
+    top: 0;
+    left: 0;
+    margin: 0;
+    object-fit: cover;
+    z-index: -1;
+
+}
+.url{
+    color: #ffffff;
+    text-decoration: none;
+}
+.url:hover{
+    color: red;
+}
+.colortextlink{
+    text-align: center;
+    margin-top: 15px;
+}
+
+
+
+
+
+
+
+
